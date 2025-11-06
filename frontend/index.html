@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Cadastro de Produtos</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Cadastro de Produtos</h1>
+
+  <div class="formulario">
+    <input type="text" id="nome" placeholder="Nome do Produto">
+    <input type="number" id="preco" placeholder="Preço">
+    <button onclick="incluirProduto()">Confirmar Inclusão</button>
+    <button onclick="limparCampos()">Limpar</button>
+  </div>
+
+  <h2>Lista de Produtos</h2>
+  <table id="tabela">
+    <thead>
+      <tr>
+        <th>ID</th>
+        <th>Nome</th>
+        <th>Preço</th>
+      </tr>
+    </thead>
+    <tbody></tbody>
+  </table>
+
+  <script src="script.js"></script>
+</body>
+</html>
